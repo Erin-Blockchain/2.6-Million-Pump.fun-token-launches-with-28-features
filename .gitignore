@@ -1,0 +1,10 @@
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.jsonl
+*.jsonl.gz
+*.zip
+.env
+__pycache__/
+.DS_Store

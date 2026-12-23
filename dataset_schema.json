@@ -1,0 +1,72 @@
+{
+  "format": "JSON Lines",
+  "compression": "gzip",
+  "fields_in_first_sample": {
+    "bonding_curve": [
+      "string"
+    ],
+    "creator": [
+      "string"
+    ],
+    "discovered_at": [
+      "integer"
+    ],
+    "feature_build_version": [
+      "null",
+      "string"
+    ],
+    "five_hour_complete": [
+      "boolean"
+    ],
+    "gate": [
+      "object"
+    ],
+    "launch_payer": [
+      "string"
+    ],
+    "launch_signature": [
+      "string"
+    ],
+    "launch_slot": [
+      "integer"
+    ],
+    "launch_timestamp_utc": [
+      "string"
+    ],
+    "launch_unix": [
+      "integer"
+    ],
+    "materialized_features": [
+      "null",
+      "object"
+    ],
+    "mint": [
+      "string"
+    ],
+    "name": [
+      "string"
+    ],
+    "quote_mint": [
+      "string"
+    ],
+    "source": [
+      "string"
+    ],
+    "symbol": [
+      "string"
+    ],
+    "token_decimals": [
+      "integer"
+    ],
+    "token_program": [
+      "string"
+    ],
+    "token_total_supply_raw": [
+      "string"
+    ],
+    "uri": [
+      "string"
+    ]
+  },
+  "type_inference_sample_records": 5000
+}

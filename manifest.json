@@ -1,0 +1,12 @@
+{
+  "dataset": "2.6 Million Pump.fun Token Launches with 28 Features",
+  "filename": "solana_pumpfun_launches_2026-10-06_to_2026-12-05.jsonl.gz",
+  "format": "JSONL.GZ",
+  "records": 2626401,
+  "coverage_start": "2026-10-06",
+  "coverage_end": "2026-12-05",
+  "size_bytes": 599216436,
+  "sha256": "0fa171df552870d7e40ffcc8ce1173040d86d286da8812bd9b5d0908dbcbbe7a",
+  "schema_file": "dataset_schema.json",
+  "title": "2.6 Million Pump.fun Token Launches with 28 Features"
+}
